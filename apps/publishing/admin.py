@@ -6,11 +6,7 @@ from .github import is_rebuild_configured, request_site_rebuild
 
 
 class RebuildsSiteMixin(admin.ModelAdmin):
-    """Пересобирает сайт один раз после любого изменения через админку.
-
-    Все изменяющие запросы админки проходят через `log_*`, поэтому достаточно
-    отметить запрос там, а отправку отложить до фиксации транзакции.
-    """
+    """Пересобирает сайт после правок в админке, один раз за запрос."""
 
     _scheduled_attribute = "_site_rebuild_scheduled"
 

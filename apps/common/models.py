@@ -9,7 +9,7 @@ class PublishableQuerySet(models.QuerySet):
 
 
 class PublishableModel(models.Model):
-    """Запись, которую можно подготовить в админке и показать на сайте позже."""
+    """Запись можно скрыть с сайта."""
 
     is_published = models.BooleanField("Показывать на сайте", default=True, db_index=True)
     created_at = models.DateTimeField("Создано", auto_now_add=True)

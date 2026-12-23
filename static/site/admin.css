@@ -1,13 +1,6 @@
-/*
- * Тема админки в цветах сайта (wazzupjohnny-web/src/app/globals.css): тёмный фон
- * и жёлтый акцент с логотипа.
- *
- * Тема одна — тёмная: переменные перекрыты и для светлой, и для тёмной темы
- * Django, переключатель скрыт. Файл подключается после стилей Django
- * (templates/admin/base_site.html), поэтому при равной специфичности побеждает он.
- */
+/* Тема админки в цветах сайта */
 
-/* Заголовки — Dela Gothic One, как на сайте (лицензия OFL — fonts/OFL.txt). */
+/* Шрифт как на сайте */
 @font-face {
     font-family: "Dela Gothic One";
     font-weight: 400;
@@ -113,7 +106,7 @@ html[data-theme="dark"] {
     --object-tools-hover-bg: var(--site-surface-3);
 }
 
-/* Тема одна — переключатель не нужен. */
+/* Тема одна, переключатель не нужен */
 .theme-toggle {
     display: none !important;
 }
@@ -180,7 +173,7 @@ fieldset.module,
     border: 1px solid var(--site-stroke);
 }
 
-/* Модуль внутри инлайна — без второй рамки. */
+/* Убираем двойную рамку */
 .inline-group .module,
 .inline-group .inline-related {
     border: none;
@@ -208,9 +201,7 @@ fieldset.module,
     color: var(--site-accent);
 }
 
-/* Список: Django кладёт фильтр внутрь #changelist (.module), и общая рамка
-   модуля обводила и список, и фильтр — фильтр «наезжал» на неё. Рамка —
-   у колонки списка, у фильтра — своя, рядом. */
+/* Рамка только у списка, фильтр отдельно */
 #changelist.module {
     background: transparent;
     border: none;
@@ -225,7 +216,7 @@ fieldset.module,
     overflow: hidden;
 }
 
-/* Таблица внутри рамки колонки — без второй рамки; широкая прокручивается. */
+/* Широкая таблица прокручивается */
 #changelist .results {
     border: none;
     border-radius: 0;
@@ -238,9 +229,7 @@ fieldset.module,
     padding: 8px 12px;
 }
 
-/* Строка действий и подпись «N объектов» — на фоне рамки, а не страницы.
-   #container — чтобы перебить changelists.css Django: он подключается
-   после этого файла с той же специфичностью. */
+/* Фон для строки действий */
 #container #changelist .actions,
 #container #changelist .paginator,
 #container #changelist .changelist-footer,
@@ -258,7 +247,7 @@ fieldset.module,
     padding: 10px 12px;
 }
 
-/* Таблица списка: строки на поверхности, заголовок чуть светлее. */
+/* Таблица списка */
 #changelist table thead th {
     background: var(--site-surface-2);
 }
@@ -267,8 +256,7 @@ fieldset.module,
     border-radius: 0;
 }
 
-/* Полосы строк: Django красит нечётные в фон страницы — внутри серой рамки
-   они выглядели чёрными. Здесь — от фона рамки, чуть светлее на чётных. */
+/* Свой цвет для чётных и нечётных строк */
 #container tr:nth-child(odd),
 #container .row-form-errors {
     background: transparent;
@@ -347,7 +335,7 @@ a.button,
     border: 1px solid var(--site-stroke);
 }
 
-/* Второстепенные кнопки — на поверхности, главная («Сохранить») — жёлтая. */
+/* Главная кнопка жёлтая, остальные серые */
 .submit-row input:not(.default) {
     background: var(--site-surface-2);
     color: var(--site-text);
@@ -422,8 +410,7 @@ p.file-upload img {
     border-radius: var(--site-radius-sm);
 }
 
-/* --- Страница входа ---
- * login.css подключается после этого файла — селекторы через body.login. */
+/* Страница входа */
 
 body.login {
     background: var(--site-bg);
@@ -457,9 +444,7 @@ body.login .submit-row input:hover {
     background: var(--site-accent-pressed);
 }
 
-/* Ссылки в таблицах, фильтрах и крошках — без подчёркивания, оно появляется
- * при наведении. Префикс #container — чтобы перебить правило Django
- * a:not(#header a, …), у которого в специфичности есть id. */
+/* Подчёркивание только при наведении */
 #container #changelist table a:link,
 #container #changelist table a:visited,
 #container #changelist-filter a:link,
@@ -475,14 +460,12 @@ body.login .submit-row input:hover {
     text-decoration: underline;
 }
 
-/* Колонка «Последние действия» — без своей подложки, карточка и так видна. */
+/* Последние действия без фона */
 #content-related {
     background: transparent;
 }
 
-/* --- Иконки действий ---
- * Свои вместо иконок Django (жёлтый карандаш, зелёный плюс, синий глаз):
- * Material Design Icons в цветах сайта. */
+/* Свои иконки */
 
 .addlink,
 .changelink,
@@ -514,7 +497,7 @@ body.login .submit-row input:hover {
     background-image: url(icons/delete.svg);
 }
 
-/* Кнопки у полей-связей: Django рисует их <img>, подменяем картинку. */
+/* Иконки у связанных полей */
 .related-widget-wrapper-link.change-related img {
     content: url(icons/change.svg);
 }
@@ -577,10 +560,7 @@ body.login #site-name a {
     font-size: 1.25rem;
 }
 
-/* --- Хлебные крошки ---
- * Разделитель — шеврон из Material Design Icons вместо символа «›» Django.
- * Иконка — маска, цвет берётся из фона: так шеврон приглушённый, как текст
- * крошек. */
+/* Хлебные крошки */
 
 ol.breadcrumbs li {
     display: inline-flex;

@@ -8,13 +8,13 @@ from rest_framework.response import Response
 
 @require_safe
 def health(_request: HttpRequest) -> JsonResponse:
-    """Проверка для Docker и мониторинга: приложение отвечает, база доступна."""
+    """Проверка для Docker."""
     connection.ensure_connection()
     return JsonResponse({"status": "ok"})
 
 
 class PublicCacheMixin:
-    """Разрешает кешировать успешные ответы публичного API."""
+    """Кеш для публичного API."""
 
     def finalize_response(self, *args, **kwargs) -> Response:
         response = super().finalize_response(*args, **kwargs)

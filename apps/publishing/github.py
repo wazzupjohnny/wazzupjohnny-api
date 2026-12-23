@@ -1,4 +1,4 @@
-"""Запуск пересборки фронтенда: сайт статический и берёт данные из API при сборке."""
+"""Пересборка сайта через GitHub Actions."""
 
 import json
 import logging
@@ -19,8 +19,8 @@ def is_rebuild_configured() -> bool:
 
 
 def request_site_rebuild() -> bool:
-    """Просит GitHub Actions пересобрать сайт. Возвращает False, если запрос не принят."""
-    request = Request(  # noqa: S310 — адрес собран из константы с https
+    """True, если GitHub принял запрос."""
+    request = Request(  # noqa: S310
         DISPATCH_URL.format(repository=settings.GITHUB_WEB_REPOSITORY),
         data=json.dumps({"event_type": CONTENT_UPDATED_EVENT}).encode(),
         headers={

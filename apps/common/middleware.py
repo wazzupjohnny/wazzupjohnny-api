@@ -7,7 +7,7 @@ ADMIN_URLCONF = "config.admin_urls"
 
 
 class AdminHostMiddleware:
-    """На хосте ADMIN_HOST отдаёт админку от корня, а API там недоступен."""
+    """На admin.wazzupjohnny.ru админка открывается сразу с главной."""
 
     def __init__(self, get_response: Callable[[HttpRequest], HttpResponse]) -> None:
         self.get_response = get_response

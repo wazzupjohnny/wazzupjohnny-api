@@ -25,7 +25,7 @@ class ArticleAdmin(RebuildsSiteMixin, admin.ModelAdmin):
     }
 
     def get_readonly_fields(self, request, obj=None):
-        """Адрес созданной статьи не меняется: на него уже ведут ссылки и поисковики."""
+        """Адрес статьи после создания не меняем, на него уже есть ссылки."""
         return ["slug"] if obj else []
 
     def get_prepopulated_fields(self, request, obj=None):

@@ -1,4 +1,4 @@
-"""Адреса отдельного хоста админки: она открывается сразу от корня."""
+"""Адреса для admin.wazzupjohnny.ru."""
 
 from django.contrib import admin
 from django.urls import path

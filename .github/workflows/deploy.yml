@@ -32,7 +32,7 @@ jobs:
       - run: uv run ruff check .
       - run: uv run ruff format --check .
       - run: uv run python manage.py makemigrations --check --dry-run
-      # Без DEBUG шаблоны админки берут пути к статике из манифеста.
+      # Без этого падают тесты админки
       - run: uv run python manage.py collectstatic --noinput
       - run: uv run pytest
 
@@ -68,7 +68,7 @@ jobs:
       packages: read
     concurrency: production
     steps:
-      # compose.yml и deploy.sh кладёт на сервер репозиторий wazzupjohnny-infra.
+      # compose.yml и deploy.sh лежат в wazzupjohnny-infra
       - uses: appleboy/ssh-action@v1
         env:
           REGISTRY_USER: ${{ github.actor }}

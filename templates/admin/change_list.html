@@ -1,8 +1,7 @@
 {% extends "admin/change_list.html" %}
 {% load i18n %}
 
-{# Заголовок списка — название раздела во множественном числе («Статьи»): #}
-{# у Django «Выберите %s для изменения» с именительным падежом («Выберите Статья»). #}
+{# Нормальный заголовок вместо «Выберите Статья» #}
 
 {% block title %}{% if cl.formset and cl.formset.errors %}{% translate "Error:" %} {% endif %}{{ cl.opts.verbose_name_plural|capfirst }} | {{ site_title|default:_('Django site admin') }}{% endblock %}
 

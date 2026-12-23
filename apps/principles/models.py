@@ -6,7 +6,7 @@ from apps.common.models import PublishableModel
 
 
 class Principle(PublishableModel):
-    """Пункт блока «Как я пишу код» со ссылкой на статью или внешний пример."""
+    """Пункт из блока «Как я пишу код»."""
 
     title = models.CharField("Заголовок", max_length=100)
     text = models.TextField("Текст", max_length=400)
