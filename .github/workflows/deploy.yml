@@ -32,6 +32,8 @@ jobs:
       - run: uv run ruff check .
       - run: uv run ruff format --check .
       - run: uv run python manage.py makemigrations --check --dry-run
+      # Без DEBUG шаблоны админки берут пути к статике из манифеста.
+      - run: uv run python manage.py collectstatic --noinput
       - run: uv run pytest
 
   build:
