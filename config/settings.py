@@ -1,4 +1,4 @@
-"""Настройки проекта. Всё, что зависит от окружения, читается из переменных среды."""
+"""Настройки проекта, значения берутся из .env."""
 
 from pathlib import Path
 
@@ -12,7 +12,7 @@ environ.Env.read_env(BASE_DIR / ".env")
 DEBUG = env.bool("DEBUG", default=False)
 SECRET_KEY = env.str("SECRET_KEY")
 ALLOWED_HOSTS = env.list("ALLOWED_HOSTS", default=["localhost", "127.0.0.1"])
-# Отдельный адрес админки. Пусто — админка только на /admin/.
+# Домен админки. Если пусто, она только на /admin/
 ADMIN_HOST = env.str("ADMIN_HOST", default="")
 CSRF_TRUSTED_ORIGINS = env.list("CSRF_TRUSTED_ORIGINS", default=[])
 CORS_ALLOWED_ORIGINS = env.list(
@@ -33,6 +33,7 @@ INSTALLED_APPS = [
     "apps.projects",
     "apps.articles",
     "apps.principles",
+    "apps.hobbies",
 ]
 
 MIDDLEWARE = [
@@ -98,15 +99,15 @@ REST_FRAMEWORK = {
     "UNAUTHENTICATED_USER": None,
 }
 
-# Сколько секунд браузер может переиспользовать ответ публичного API.
+# Кеш ответов API в секундах
 API_CACHE_SECONDS = 60
 
-# Пересборка статического фронтенда. Без токена функция просто выключена.
+# Пересборка сайта. Без токена не работает
 GITHUB_DISPATCH_TOKEN = env.str("GITHUB_DISPATCH_TOKEN", default="")
 GITHUB_WEB_REPOSITORY = env.str("GITHUB_WEB_REPOSITORY", default="")
 
 if not DEBUG:
-    # TLS завершается на внешнем nginx.
+    # HTTPS работает на внешнем nginx
     SECURE_PROXY_SSL_HEADER = ("HTTP_X_FORWARDED_PROTO", "https")
     SECURE_HSTS_SECONDS = 60 * 60 * 24 * 365
     SESSION_COOKIE_SECURE = True

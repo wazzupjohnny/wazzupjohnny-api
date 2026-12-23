@@ -1,10 +1,11 @@
 import json
 
 import pytest
-from django.core.management import call_command
+from django.core.management import CommandError, call_command
 
 from apps.articles.models import Article
 from apps.common.management.commands.import_content import SEED_DIR
+from apps.hobbies.models import Hobby
 from apps.principles.models import Principle
 from apps.projects.models import Project
 
@@ -18,7 +19,12 @@ def media_root(settings, tmp_path):
 
 @pytest.mark.parametrize(
     ("model", "file"),
-    [(Project, "projects.json"), (Article, "articles.json"), (Principle, "principles.json")],
+    [
+        (Project, "projects.json"),
+        (Article, "articles.json"),
+        (Principle, "principles.json"),
+        (Hobby, "hobbies.json"),
+    ],
 )
 def test_import_adds_every_seed_record_and_data_is_valid(model, file):
     call_command("import_content")
@@ -37,3 +43,15 @@ def test_repeated_import_preserves_admin_edits():
 
     assert Project.objects.count() == total
     assert Project.objects.get(slug="halsa").title == "Изменено"
+
+
+def test_import_can_be_limited_to_one_section():
+    call_command("import_content", "hobbies")
+
+    assert Hobby.objects.exists()
+    assert not Project.objects.exists()
+
+
+def test_unknown_section_is_rejected():
+    with pytest.raises(CommandError):
+        call_command("import_content", "unknown")

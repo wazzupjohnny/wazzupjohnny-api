@@ -41,7 +41,14 @@ def test_rebuild_is_skipped_without_token(
 
 
 @pytest.mark.parametrize(
-    "model", ["projects_project", "projects_technology", "articles_article", "principles_principle"]
+    "model",
+    [
+        "projects_project",
+        "projects_technology",
+        "articles_article",
+        "principles_principle",
+        "hobbies_hobby",
+    ],
 )
 def test_admin_pages_open(admin_client, model):
     for action in ("changelist", "add"):

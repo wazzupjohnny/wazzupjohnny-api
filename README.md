@@ -27,7 +27,10 @@ uv run python manage.py runserver
 | GET | `/api/v1/articles/` | статьи без текста |
 | GET | `/api/v1/articles/<slug>/` | статья с Markdown и источниками |
 | GET | `/api/v1/principles/` | блок «Как я пишу код» |
+| GET | `/api/v1/hobbies/` | блок «Когда закрываю ноутбук» |
 | GET | `/health/` | состояние приложения и базы |
+
+`import_content` только добавляет недостающее. Один раздел: `import_content hobbies`.
 
 Адрес статьи задаётся при создании и дальше не редактируется, чтобы не ломать чужие ссылки.
 
@@ -36,7 +39,7 @@ uv run python manage.py runserver
 | Каталог | Что внутри |
 |---|---|
 | `config/` | настройки и маршруты |
-| `apps/projects/`, `apps/articles/`, `apps/principles/` | модели, сериализаторы, админка |
+| `apps/projects/`, `apps/articles/`, `apps/principles/`, `apps/hobbies/` | модели, сериализаторы, админка |
 | `apps/publishing/` | пересборка фронтенда после правок в админке |
 | `apps/common/` | общая модель публикации, health, `import_content` |
 | `seed/` | начальное содержимое сайта |

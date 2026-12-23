@@ -1,22 +1,27 @@
-"""Первичное наполнение базы из каталога seed/.
-
-Команда только добавляет недостающее: записи, уже изменённые в админке,
-повторный запуск не перезаписывает.
-"""
+"""Заполняет базу из seed/. То, что уже есть, не трогает."""
 
 import json
 from pathlib import Path
 
 from django.conf import settings
 from django.core.files import File
-from django.core.management.base import BaseCommand
+from django.core.management.base import BaseCommand, CommandError, CommandParser
 from django.db import transaction
 
 from apps.articles.models import Article, ArticleSource
+from apps.hobbies.models import Hobby
 from apps.principles.models import Principle
 from apps.projects.models import Project, Technology
 
 SEED_DIR = settings.BASE_DIR / "seed"
+
+# Принципы ссылаются на статьи, поэтому идут после них
+SECTIONS = {
+    "projects": "_import_project",
+    "articles": "_import_article",
+    "principles": "_import_principle",
+    "hobbies": "_import_hobby",
+}
 
 
 def read_json(path: Path) -> list[dict]:
@@ -26,17 +31,24 @@ def read_json(path: Path) -> list[dict]:
 class Command(BaseCommand):
     help = "Добавляет в базу содержимое seed/, не трогая существующие записи"
 
-    @transaction.atomic
-    def handle(self, *args, **options) -> None:
-        projects = sum(map(self._import_project, read_json(SEED_DIR / "projects.json")))
-        articles = sum(map(self._import_article, read_json(SEED_DIR / "articles.json")))
-        # После статей: принципы на них ссылаются.
-        principles = sum(map(self._import_principle, read_json(SEED_DIR / "principles.json")))
-        self.stdout.write(
-            self.style.SUCCESS(
-                f"Добавлено: проектов {projects}, статей {articles}, принципов {principles}"
-            )
+    def add_arguments(self, parser: CommandParser) -> None:
+        parser.add_argument(
+            "sections",
+            nargs="*",
+            help=f"Что добавить: {', '.join(SECTIONS)}. По умолчанию всё",
         )
+
+    @transaction.atomic
+    def handle(self, *args, sections: list[str], **options) -> None:
+        if unknown := set(sections) - set(SECTIONS):
+            raise CommandError(f"Нет таких разделов: {', '.join(sorted(unknown))}")
+
+        for section in SECTIONS:
+            if sections and section not in sections:
+                continue
+            import_record = getattr(self, SECTIONS[section])
+            added = sum(map(import_record, read_json(SEED_DIR / f"{section}.json")))
+            self.stdout.write(self.style.SUCCESS(f"{section}: добавлено {added}"))
 
     def _import_project(self, data: dict) -> bool:
         technologies = data.pop("technologies")
@@ -68,4 +80,12 @@ class Command(BaseCommand):
         if article_slug := data.pop("article", None):
             data["article"] = Article.objects.get(slug=article_slug)
         _, created = Principle.objects.get_or_create(title=data.pop("title"), defaults=data)
+        return created
+
+    def _import_hobby(self, data: dict) -> bool:
+        image = data.pop("image")
+        hobby, created = Hobby.objects.get_or_create(title=data.pop("title"), defaults=data)
+        if created:
+            with (SEED_DIR / "hobbies" / image).open("rb") as file:
+                hobby.image.save(image, File(file))
         return created

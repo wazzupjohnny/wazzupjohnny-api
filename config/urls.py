@@ -15,6 +15,7 @@ urlpatterns = [
     path("api/v1/projects/", include("apps.projects.urls")),
     path("api/v1/articles/", include("apps.articles.urls")),
     path("api/v1/principles/", include("apps.principles.urls")),
-    # Работает только при DEBUG=True; в проде media раздаёт nginx.
+    path("api/v1/hobbies/", include("apps.hobbies.urls")),
+    # Только для локалки, на сервере картинки отдаёт nginx
     *static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT),
 ]
