@@ -1,0 +1,603 @@
+/*
+ * Тема админки в цветах сайта (wazzupjohnny-web/src/app/globals.css): тёмный фон
+ * и жёлтый акцент с логотипа.
+ *
+ * Тема одна — тёмная: переменные перекрыты и для светлой, и для тёмной темы
+ * Django, переключатель скрыт. Файл подключается после стилей Django
+ * (templates/admin/base_site.html), поэтому при равной специфичности побеждает он.
+ */
+
+/* Заголовки — Dela Gothic One, как на сайте (лицензия OFL — fonts/OFL.txt). */
+@font-face {
+    font-family: "Dela Gothic One";
+    font-weight: 400;
+    font-display: swap;
+    src: url(fonts/dela-gothic-one-cyrillic-400-normal.woff2) format("woff2");
+    unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+
+@font-face {
+    font-family: "Dela Gothic One";
+    font-weight: 400;
+    font-display: swap;
+    src: url(fonts/dela-gothic-one-latin-400-normal.woff2) format("woff2");
+    unicode-range: U+0000-00FF, U+2000-206F, U+20AC, U+2122;
+}
+
+:root,
+html[data-theme="light"],
+html[data-theme="dark"] {
+    /* Палитра сайта */
+    --site-bg: #15161a;
+    --site-surface: #1e2026;
+    --site-surface-2: #2b2e37;
+    --site-surface-3: #3a3e4a;
+    --site-text: #f4f5f7;
+    --site-text-2: #b4b7c2;
+    --site-text-3: #8b8f9d;
+    --site-accent: #ffd72b;
+    --site-accent-pressed: #e8bf0f;
+    --site-accent-subdued: rgba(255, 215, 43, 0.16);
+    --site-negative: #ff453a;
+    --site-stroke: rgba(255, 255, 255, 0.09);
+    --site-hairline: rgba(255, 255, 255, 0.06);
+
+    --site-font-heading: "Dela Gothic One", -apple-system, BlinkMacSystemFont, sans-serif;
+
+    /* Скругления */
+    --site-radius-lg: 16px;
+    --site-radius-md: 12px;
+    --site-radius-sm: 10px;
+    --site-radius-pill: 999px;
+
+    color-scheme: dark;
+    accent-color: var(--site-accent);
+
+    /* Переменные Django */
+    --primary: var(--site-surface-2);
+    --secondary: var(--site-surface);
+    --accent: var(--site-accent);
+    --primary-fg: var(--site-text);
+
+    --body-fg: var(--site-text);
+    --body-bg: var(--site-bg);
+    --body-quiet-color: var(--site-text-2);
+    --body-medium-color: var(--site-text);
+    --body-loud-color: #ffffff;
+
+    --header-color: var(--site-text-2);
+    --header-branding-color: var(--site-accent);
+    --header-bg: var(--site-surface);
+    --header-link-color: var(--site-text);
+
+    --breadcrumbs-fg: var(--site-text-3);
+    --breadcrumbs-link-fg: var(--site-text-2);
+    --breadcrumbs-bg: transparent;
+
+    --link-fg: var(--site-accent);
+    --link-hover-color: var(--site-accent-pressed);
+    --link-selected-fg: var(--site-accent);
+
+    --hairline-color: var(--site-hairline);
+    --border-color: var(--site-stroke);
+
+    --error-fg: var(--site-negative);
+
+    --message-debug-bg: var(--site-surface-2);
+    --message-debug-icon: url(../admin/img/icon-debug-dark.svg);
+    --message-info-bg: rgba(100, 210, 255, 0.14);
+    --message-info-icon: url(../admin/img/icon-info-dark.svg);
+    --message-success-bg: var(--site-accent-subdued);
+    --message-success-icon: url(../admin/img/icon-yes-dark.svg);
+    --message-warning-bg: rgba(255, 159, 10, 0.16);
+    --message-warning-icon: url(../admin/img/icon-alert-dark.svg);
+    --message-error-bg: rgba(255, 69, 58, 0.16);
+    --message-error-icon: url(../admin/img/icon-no-dark.svg);
+
+    --darkened-bg: var(--site-surface);
+    --selected-bg: var(--site-surface-2);
+    --selected-row: var(--site-accent-subdued);
+
+    --button-fg: var(--site-bg);
+    --button-bg: var(--site-accent);
+    --button-hover-bg: var(--site-accent-pressed);
+    --default-button-bg: var(--site-accent);
+    --default-button-hover-bg: var(--site-accent-pressed);
+    --close-button-bg: var(--site-surface-2);
+    --close-button-hover-bg: var(--site-surface-3);
+    --delete-button-bg: var(--site-negative);
+    --delete-button-hover-bg: #e0352b;
+
+    --object-tools-fg: var(--site-text);
+    --object-tools-bg: var(--site-surface-2);
+    --object-tools-hover-bg: var(--site-surface-3);
+}
+
+/* Тема одна — переключатель не нужен. */
+.theme-toggle {
+    display: none !important;
+}
+
+/* --- Шапка и навигация --- */
+
+#header {
+    border-bottom: 1px solid var(--site-hairline);
+}
+
+#site-name a {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 600;
+}
+
+#site-name .site-logo {
+    border-radius: 7px;
+}
+
+ol.breadcrumbs {
+    padding: 14px 40px;
+    border-bottom: 1px solid var(--site-hairline);
+}
+
+#nav-sidebar {
+    border-right-color: var(--site-hairline);
+}
+
+#nav-sidebar .current-model {
+    background: var(--site-accent-subdued);
+}
+
+#nav-filter {
+    border-radius: var(--site-radius-sm);
+}
+
+/* --- Блоки: модули, наборы полей, инлайны, фильтры --- */
+
+.module,
+fieldset.module,
+.inline-group,
+.inline-related,
+#changelist-filter,
+#changelist .results,
+.selector-available,
+.selector-chosen,
+.calendarbox,
+.clockbox,
+.dashboard .module,
+.login #container,
+.delete-confirmation ul,
+#content-related .module {
+    border-radius: var(--site-radius-lg);
+    overflow: hidden;
+}
+
+.module,
+.inline-group,
+#changelist-filter,
+#changelist .results {
+    background: var(--site-surface);
+    border: 1px solid var(--site-stroke);
+}
+
+/* Модуль внутри инлайна — без второй рамки. */
+.inline-group .module,
+.inline-group .inline-related {
+    border: none;
+    border-radius: 0;
+}
+
+.module h2,
+.module caption,
+.inline-group h2 {
+    background: var(--site-surface-2);
+    color: var(--site-text);
+    padding: 10px 14px;
+    font-weight: 600;
+}
+
+#changelist-filter {
+    margin-left: 24px;
+}
+
+#changelist-filter h2 {
+    border-radius: 0;
+}
+
+#changelist-filter li.selected a {
+    color: var(--site-accent);
+}
+
+/* Список: Django кладёт фильтр внутрь #changelist (.module), и общая рамка
+   модуля обводила и список, и фильтр — фильтр «наезжал» на неё. Рамка —
+   у колонки списка, у фильтра — своя, рядом. */
+#changelist.module {
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    overflow: visible;
+}
+
+#changelist .changelist-form-container > div {
+    background: var(--site-surface);
+    border: 1px solid var(--site-stroke);
+    border-radius: var(--site-radius-lg);
+    overflow: hidden;
+}
+
+/* Таблица внутри рамки колонки — без второй рамки; широкая прокручивается. */
+#changelist .results {
+    border: none;
+    border-radius: 0;
+    overflow-x: auto;
+}
+
+#toolbar {
+    border: none;
+    background: transparent;
+    padding: 8px 12px;
+}
+
+/* Строка действий и подпись «N объектов» — на фоне рамки, а не страницы.
+   #container — чтобы перебить changelists.css Django: он подключается
+   после этого файла с той же специфичностью. */
+#container #changelist .actions,
+#container #changelist .paginator,
+#container #changelist .changelist-footer,
+#container #changelist .changelist-footer .paginator {
+    background: transparent;
+    color: var(--site-text-2);
+}
+
+#container #changelist .actions {
+    border-color: var(--site-stroke);
+}
+
+#container #changelist .paginator {
+    border-color: var(--site-stroke);
+    padding: 10px 12px;
+}
+
+/* Таблица списка: строки на поверхности, заголовок чуть светлее. */
+#changelist table thead th {
+    background: var(--site-surface-2);
+}
+
+#changelist .results table {
+    border-radius: 0;
+}
+
+/* Полосы строк: Django красит нечётные в фон страницы — внутри серой рамки
+   они выглядели чёрными. Здесь — от фона рамки, чуть светлее на чётных. */
+#container tr:nth-child(odd),
+#container .row-form-errors {
+    background: transparent;
+}
+
+#container tr:nth-child(even),
+#container tr:nth-child(even) .errorlist,
+#container tr:nth-child(odd) + .row-form-errors,
+#container tr:nth-child(odd) + .row-form-errors .errorlist {
+    background: rgba(255, 255, 255, 0.025);
+}
+
+#container .results tbody tr:hover {
+    background: rgba(255, 255, 255, 0.06);
+}
+
+/* --- Поля ввода --- */
+
+input[type="text"],
+input[type="password"],
+input[type="email"],
+input[type="url"],
+input[type="number"],
+input[type="tel"],
+input[type="search"],
+input[type="date"],
+input[type="time"],
+input[type="datetime-local"],
+textarea,
+select,
+.vTextField,
+.select2-container--admin-autocomplete .select2-selection {
+    border-radius: var(--site-radius-sm);
+    border-color: var(--site-stroke);
+    background: var(--site-bg);
+    color: var(--site-text);
+    padding: 7px 10px;
+}
+
+select {
+    padding-block: 6px;
+}
+
+select[multiple] {
+    padding: 4px;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    border-color: var(--site-accent);
+    outline: none;
+    box-shadow: 0 0 0 3px var(--site-accent-subdued);
+}
+
+/* --- Кнопки --- */
+
+.button,
+input[type="submit"],
+input[type="button"],
+.submit-row input,
+a.button,
+.submit-row a.deletelink,
+.submit-row a.closelink,
+.submit-row a.cancel-link,
+#changelist-search input[type="submit"],
+#changelist .actions .button {
+    border-radius: var(--site-radius-pill);
+    font-weight: 600;
+    padding: 9px 18px;
+}
+
+.submit-row {
+    border-radius: var(--site-radius-lg);
+    background: var(--site-surface);
+    border: 1px solid var(--site-stroke);
+}
+
+/* Второстепенные кнопки — на поверхности, главная («Сохранить») — жёлтая. */
+.submit-row input:not(.default) {
+    background: var(--site-surface-2);
+    color: var(--site-text);
+}
+
+.submit-row input:not(.default):hover,
+.submit-row input:not(.default):focus {
+    background: var(--site-surface-3);
+}
+
+.submit-row a.deletelink,
+.submit-row a.deletelink:link,
+.submit-row a.deletelink:visited,
+.delete-confirmation form input[type="submit"] {
+    color: #ffffff;
+}
+
+.submit-row a.closelink,
+.submit-row a.cancel-link,
+.delete-confirmation form .cancel-link {
+    color: var(--site-text);
+}
+
+.object-tools a,
+.object-tools a:link,
+.object-tools a:visited {
+    border-radius: var(--site-radius-pill);
+    padding: 5px 14px;
+}
+
+.object-tools a.addlink {
+    background-color: var(--site-accent);
+    color: var(--site-bg);
+    background-image: none;
+    padding-right: 14px;
+}
+
+.object-tools a.addlink:hover,
+.object-tools a.addlink:focus {
+    background-color: var(--site-accent-pressed);
+}
+
+/* --- Сообщения, пагинация, прочее --- */
+
+ul.messagelist li {
+    border-radius: var(--site-radius-md);
+    margin-bottom: 8px;
+    color: var(--site-text);
+}
+
+.paginator a:link,
+.paginator a:visited,
+.paginator .this-page {
+    border-radius: var(--site-radius-sm);
+}
+
+.paginator .this-page {
+    color: var(--site-accent);
+}
+
+.errornote,
+ul.errorlist {
+    border-radius: var(--site-radius-sm);
+}
+
+.errornote {
+    background: rgba(255, 69, 58, 0.12);
+}
+
+.file-thumbnail img,
+p.file-upload img {
+    border-radius: var(--site-radius-sm);
+}
+
+/* --- Страница входа ---
+ * login.css подключается после этого файла — селекторы через body.login. */
+
+body.login {
+    background: var(--site-bg);
+}
+
+body.login #container {
+    background: var(--site-surface);
+    border: 1px solid var(--site-stroke);
+    border-radius: var(--site-radius-lg);
+    overflow: hidden;
+    margin-top: 12vh;
+}
+
+body.login #header {
+    background: transparent;
+    border-bottom: 1px solid var(--site-hairline);
+}
+
+body.login .submit-row {
+    border: none;
+    background: transparent;
+}
+
+body.login .submit-row input {
+    width: 100%;
+    background: var(--site-accent);
+    color: var(--site-bg);
+}
+
+body.login .submit-row input:hover {
+    background: var(--site-accent-pressed);
+}
+
+/* Ссылки в таблицах, фильтрах и крошках — без подчёркивания, оно появляется
+ * при наведении. Префикс #container — чтобы перебить правило Django
+ * a:not(#header a, …), у которого в специфичности есть id. */
+#container #changelist table a:link,
+#container #changelist table a:visited,
+#container #changelist-filter a:link,
+#container #changelist-filter a:visited,
+#container ol.breadcrumbs a:link,
+#container ol.breadcrumbs a:visited {
+    text-decoration: none;
+}
+
+#container #changelist table a:hover,
+#container #changelist-filter a:hover,
+#container ol.breadcrumbs a:hover {
+    text-decoration: underline;
+}
+
+/* Колонка «Последние действия» — без своей подложки, карточка и так видна. */
+#content-related {
+    background: transparent;
+}
+
+/* --- Иконки действий ---
+ * Свои вместо иконок Django (жёлтый карандаш, зелёный плюс, синий глаз):
+ * Material Design Icons в цветах сайта. */
+
+.addlink,
+.changelink,
+.inlinechangelink,
+.viewlink,
+.inlineviewlink,
+.deletelink {
+    padding-left: 18px;
+    background-position: 0 center;
+    background-repeat: no-repeat;
+    background-size: 14px 14px;
+}
+
+.addlink {
+    background-image: url(icons/add.svg);
+}
+
+.changelink,
+.inlinechangelink {
+    background-image: url(icons/change.svg);
+}
+
+.viewlink,
+.inlineviewlink {
+    background-image: url(icons/view.svg);
+}
+
+.deletelink {
+    background-image: url(icons/delete.svg);
+}
+
+/* Кнопки у полей-связей: Django рисует их <img>, подменяем картинку. */
+.related-widget-wrapper-link.change-related img {
+    content: url(icons/change.svg);
+}
+
+.related-widget-wrapper-link.add-related img {
+    content: url(icons/add.svg);
+}
+
+.related-widget-wrapper-link.view-related img {
+    content: url(icons/view.svg);
+}
+
+.related-widget-wrapper-link.delete-related img {
+    content: url(icons/delete.svg);
+}
+
+.related-widget-wrapper-link img {
+    width: 20px;
+    height: 20px;
+}
+
+/* --- Заголовки шрифтом сайта --- */
+
+#site-name,
+#site-name a,
+#content h1,
+#content-main h2,
+#content-related h2,
+.module h2,
+.module caption,
+.inline-group h2,
+#changelist-filter h2,
+body.login #header h1 {
+    font-family: var(--site-font-heading);
+    font-weight: 400;
+}
+
+#site-name a {
+    font-size: 1.25rem;
+}
+
+#content h1 {
+    font-size: 1.75rem;
+    line-height: 1.2;
+    margin-bottom: 18px;
+}
+
+.module h2,
+.module caption,
+.inline-group h2,
+#changelist-filter h2 {
+    font-size: 0.9375rem;
+}
+
+#content-related h2 {
+    font-size: 1.125rem;
+}
+
+body.login #site-name a {
+    font-size: 1.25rem;
+}
+
+/* --- Хлебные крошки ---
+ * Разделитель — шеврон из Material Design Icons вместо символа «›» Django.
+ * Иконка — маска, цвет берётся из фона: так шеврон приглушённый, как текст
+ * крошек. */
+
+ol.breadcrumbs li {
+    display: inline-flex;
+    align-items: center;
+}
+
+ol.breadcrumbs li:not([aria-current="page"])::after {
+    content: "" / "";
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    margin: 0 4px;
+    background-color: var(--site-text-3);
+    -webkit-mask: url(icons/chevron.svg) center / contain no-repeat;
+    mask: url(icons/chevron.svg) center / contain no-repeat;
+}
+
+ol.breadcrumbs li[aria-current="page"] {
+    color: var(--site-text-2);
+}

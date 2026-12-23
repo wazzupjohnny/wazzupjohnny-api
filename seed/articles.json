@@ -1,0 +1,389 @@
+[
+  {
+    "slug": "css-scroll-driven-animations",
+    "title": "Анимации по скроллу на чистом CSS: когда JavaScript уже не нужен",
+    "description": "Полоса прочтения, появление блоков и параллакс через animation-timeline. Плюс что делать со старыми браузерами",
+    "published_on": "2026-12-23",
+    "sources": [
+      {
+        "label": "MDN: animation-timeline",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/animation-timeline"
+      },
+      {
+        "label": "Scroll-driven Animations: демо и инструменты",
+        "url": "https://scroll-driven-animations.style/"
+      }
+    ]
+  },
+  {
+    "slug": "next-static-export-github-pages",
+    "title": "Next.js без сервера: собираю статику и выкладываю на GitHub Pages",
+    "description": "Настройки экспорта, динамические страницы, деплой через Actions и чего в статике не будет",
+    "published_on": "2026-11-19",
+    "sources": [
+      {
+        "label": "Next.js: Static Exports",
+        "url": "https://nextjs.org/docs/app/guides/static-exports"
+      }
+    ]
+  },
+  {
+    "slug": "discriminated-unions-react-state",
+    "title": "isLoading, isError, data: почему я храню состояние запроса одним объектом",
+    "description": "Как размеченные объединения TypeScript убирают невозможные состояния и лишние проверки в компонентах",
+    "published_on": "2026-10-31",
+    "sources": [
+      {
+        "label": "TypeScript: Discriminated Unions",
+        "url": "https://www.typescriptlang.org/docs/handbook/2/narrowing.html#discriminated-unions"
+      }
+    ]
+  },
+  {
+    "slug": "zod-validate-api-response",
+    "title": "Типы с бэка врут: проверяю ответы API через Zod",
+    "description": "Почему as User ничего не проверяет, как получить типы из схемы и где ставить проверку, чтобы не страдать",
+    "published_on": "2026-09-08",
+    "sources": [
+      {
+        "label": "Документация Zod",
+        "url": "https://zod.dev/"
+      }
+    ]
+  },
+  {
+    "slug": "button-not-div-accessibility",
+    "title": "Кнопка это button: доступность без занудства",
+    "description": "Почему div с onClick работает не у всех, что с этим делать и как проверить страницу за пять минут",
+    "published_on": "2026-08-20",
+    "sources": [
+      {
+        "label": "MDN: button",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/button"
+      },
+      {
+        "label": "MDN: :focus-visible",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/:focus-visible"
+      }
+    ]
+  },
+  {
+    "slug": "use-sync-external-store-local-storage",
+    "title": "localStorage в React без ошибок гидратации: разбираю useSyncExternalStore",
+    "description": "Пишем хук для localStorage, который дружит с SSR и синхронизируется между вкладками",
+    "published_on": "2026-07-17",
+    "sources": [
+      {
+        "label": "React: useSyncExternalStore",
+        "url": "https://react.dev/reference/react/useSyncExternalStore"
+      },
+      {
+        "label": "Моя библиотека react-stateful-hooks",
+        "url": "https://github.com/eugenepokalyuk/react-stateful-hooks"
+      }
+    ]
+  },
+  {
+    "slug": "responsive-css-without-media-queries",
+    "title": "Адаптив почти без media query: grid, clamp и container queries",
+    "description": "Сетка, которая сама считает колонки, текст, который растет с экраном, и карточки, которые смотрят на свое место",
+    "published_on": "2026-06-18",
+    "sources": [
+      {
+        "label": "MDN: Container queries",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_containment/Container_queries"
+      },
+      {
+        "label": "MDN: clamp()",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/clamp"
+      }
+    ]
+  },
+  {
+    "slug": "redux-saga-to-rtk-query",
+    "title": "С Redux-Saga на RTK Query: что я выкинул, а что оставил",
+    "description": "Переписываем загрузку списка с саги на RTK Query, разбираем кеш, теги и случаи, где сага всё ещё нужна",
+    "published_on": "2026-05-25",
+    "sources": [
+      {
+        "label": "RTK Query Overview",
+        "url": "https://redux-toolkit.js.org/rtk-query/overview"
+      },
+      {
+        "label": "Redux: Side Effects Approaches",
+        "url": "https://redux.js.org/usage/side-effects-approaches"
+      }
+    ]
+  },
+  {
+    "slug": "compound-keys-react-modern-switch-case",
+    "title": "Композитные ключи в React+TS или когда switch-case не всегда удобно",
+    "description": "Заменяю разросшийся switch-case объектом с составными ключами и типами TypeScript",
+    "published_on": "2026-04-02",
+    "sources": [
+      {
+        "label": "TypeScript Template Literal Types",
+        "url": "https://www.typescriptlang.org/docs/handbook/2/template-literal-types.html"
+      },
+      {
+        "label": "TanStack Query keys (аналог)",
+        "url": "https://tanstack.com/query/latest/docs/framework/react/guides/query-keys"
+      }
+    ]
+  },
+  {
+    "slug": "frontend-tests-what-to-check",
+    "title": "Что тестировать на фронте, чтобы потом не удалять тесты",
+    "description": "Проверяем то, что видит пользователь, а не внутренности. С чего начать и что можно пропустить",
+    "published_on": "2026-03-19",
+    "sources": [
+      {
+        "label": "Testing Library: Queries",
+        "url": "https://testing-library.com/docs/queries/about/"
+      },
+      {
+        "label": "Playwright: Best Practices",
+        "url": "https://playwright.dev/docs/best-practices"
+      }
+    ]
+  },
+  {
+    "slug": "redux-store-interface",
+    "title": "Зачем создавать свои интерфейсы TS в Redux: не копируй бэкенд",
+    "description": "Почему форму данных в сторе стоит описывать под интерфейс, а не копировать ответ бэкенда",
+    "published_on": "2026-02-12",
+    "sources": [
+      {
+        "label": "Типизированные хуки",
+        "url": "https://react-redux.js.org/using-react-redux/usage-with-typescript/"
+      },
+      {
+        "label": "Паттерны типизации RTK",
+        "url": "https://redux-toolkit.js.org/usage/usage-with-typescript"
+      },
+      {
+        "label": "Паттерны типизации",
+        "url": "https://redux.js.org/usage/usage-with-typescript"
+      },
+      {
+        "label": "Reddit: RTK + TS оптимальная типизация - опыт senior dev",
+        "url": "https://www.reddit.com/r/reactjs/comments/1dy8pox/using_reduxtoolkit_with_typescript_react_whats/"
+      },
+      {
+        "label": "DEV.to: Практические примеры",
+        "url": "https://dev.to/tris909/how-to-use-redux-with-typescript-1oag"
+      }
+    ]
+  },
+  {
+    "slug": "feature-sliced-design-simple",
+    "title": "Feature-Sliced Design простыми словами",
+    "description": "Куда класть код, когда папка components уже не спасает, и как не развести папки ради папок",
+    "published_on": "2026-01-22",
+    "sources": [
+      {
+        "label": "Документация Feature-Sliced Design",
+        "url": "https://feature-sliced.design/"
+      }
+    ]
+  },
+  {
+    "slug": "native-dialog-modal",
+    "title": "Модалка без библиотек: что умеет обычный dialog",
+    "description": "Esc, фокус и затемнение из коробки. Собираю модалку на HTML и на React",
+    "published_on": "2025-12-18",
+    "sources": [
+      {
+        "label": "MDN: dialog",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/dialog"
+      }
+    ]
+  },
+  {
+    "slug": "promise-all-request-waterfall",
+    "title": "Почему страница грузится три секунды: водопад запросов и Promise.all",
+    "description": "Находим запросы, которые зря ждут друг друга, и решаем, что делать, если один из них упал",
+    "published_on": "2025-11-20",
+    "sources": [
+      {
+        "label": "MDN: Promise.all()",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/all"
+      },
+      {
+        "label": "MDN: Promise.allSettled()",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/allSettled"
+      }
+    ]
+  },
+  {
+    "slug": "react-error-boundary",
+    "title": "Белый экран в React: ставим Error Boundary туда, где он нужен",
+    "description": "Как не уронить всю страницу из-за одного виджета и какие ошибки Error Boundary не поймает",
+    "published_on": "2025-10-16",
+    "sources": [
+      {
+        "label": "React: Component, Error Boundary",
+        "url": "https://react.dev/reference/react/Component#catching-rendering-errors-with-an-error-boundary"
+      },
+      {
+        "label": "react-error-boundary",
+        "url": "https://github.com/bvaughn/react-error-boundary"
+      }
+    ]
+  },
+  {
+    "slug": "use-ref-vs-use-state",
+    "title": "useRef или useState: как больше не путать",
+    "description": "Одна разница, из-за которой счетчик показывает ноль. Плюс таймеры, фокус и чужие библиотеки",
+    "published_on": "2025-09-25",
+    "sources": [
+      {
+        "label": "React: useRef",
+        "url": "https://react.dev/reference/react/useRef"
+      }
+    ]
+  },
+  {
+    "slug": "z-index-stacking-context",
+    "title": "z-index: 9999 не работает, и вот почему",
+    "description": "Контексты наложения на примере папок: кто их создает, как искать виноватого и как чинить",
+    "published_on": "2025-08-19",
+    "sources": [
+      {
+        "label": "MDN: Stacking context",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_positioned_layout/Stacking_context"
+      },
+      {
+        "label": "MDN: isolation",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/isolation"
+      }
+    ]
+  },
+  {
+    "slug": "as-const-satisfies-magic-strings",
+    "title": "Убираю магические строки: as const и satisfies в TypeScript",
+    "description": "Как хранить статусы и маршруты в одном месте, чтобы опечатки ловил компилятор",
+    "published_on": "2025-07-24",
+    "sources": [
+      {
+        "label": "TypeScript 4.9: satisfies",
+        "url": "https://www.typescriptlang.org/docs/handbook/release-notes/typescript-4-9.html"
+      }
+    ]
+  },
+  {
+    "slug": "matter-js-detailed",
+    "title": "Matter JS: Подробный разбор интерактивной физики React-компонента",
+    "description": "Разбираю React-компонент с физикой на Matter.js: движок, рендер, перетаскивание и очистка при размонтировании",
+    "published_on": "2025-06-21",
+    "sources": [
+      {
+        "label": "Документация Matter.js",
+        "url": "https://brm.io/matter-js/"
+      },
+      {
+        "label": "React Hooks",
+        "url": "https://react.dev/reference/react/hooks"
+      },
+      {
+        "label": "Intersection Observer API",
+        "url": "https://developer.mozilla.org/ru/docs/Web/API/Intersection_Observer_API"
+      }
+    ]
+  },
+  {
+    "slug": "redux-observable-vs-redux-saga",
+    "title": "Как работает Redux Observable с RxJS и почему он круче Redux Saga",
+    "description": "Как устроены эпики в Redux Observable, чем отличаются операторы RxJS и когда они удобнее саг",
+    "published_on": "2025-05-24",
+    "sources": [
+      {
+        "label": "Официальная документация Redux Observable",
+        "url": "https://redux-observable.js.org/"
+      },
+      {
+        "label": "RxJS Documentation",
+        "url": "https://rxjs.dev/guide/overview"
+      },
+      {
+        "label": "Статья на Хабре про Redux Observable и RxJS",
+        "url": "https://habr.com/ru/companies/alfa/articles/460155/"
+      }
+    ]
+  },
+  {
+    "slug": "use-memo-use-callback-when",
+    "title": "useMemo и useCallback: когда они правда нужны",
+    "description": "Почему useCallback на обычной кнопке бесполезен и что попробовать до мемоизации",
+    "published_on": "2025-04-17",
+    "sources": [
+      {
+        "label": "React: useMemo",
+        "url": "https://react.dev/reference/react/useMemo"
+      },
+      {
+        "label": "React: useCallback",
+        "url": "https://react.dev/reference/react/useCallback"
+      }
+    ]
+  },
+  {
+    "slug": "redux-saga-intro",
+    "title": "Введение в Redux-Saga: простой и мощный способ управления сайд-эффектами",
+    "description": "Как описывать сайд-эффекты генераторами: watcher- и worker-саги, эффекты, отмена и параллельные запросы",
+    "published_on": "2025-03-20",
+    "sources": [
+      {
+        "label": "Официальная документация Redux-Saga",
+        "url": "https://redux-saga.js.org/"
+      },
+      {
+        "label": "Пример использования Redux-Saga на GitHub",
+        "url": "https://github.com/redux-saga/redux-saga"
+      }
+    ]
+  },
+  {
+    "slug": "you-might-not-need-use-effect",
+    "title": "Этот useEffect тебе не нужен",
+    "description": "Вычисляемые значения, фильтры и отправка форм без эффектов. И где эффект на своем месте",
+    "published_on": "2025-02-27",
+    "sources": [
+      {
+        "label": "React: You Might Not Need an Effect",
+        "url": "https://react.dev/learn/you-might-not-need-an-effect"
+      }
+    ]
+  },
+  {
+    "slug": "react-list-keys",
+    "title": "key={index} и куда уезжают твои инпуты",
+    "description": "Что React делает с ключами, почему индекс ломает списки и как сбросить состояние через key",
+    "published_on": "2025-01-23",
+    "sources": [
+      {
+        "label": "React: Rendering Lists",
+        "url": "https://react.dev/learn/rendering-lists"
+      }
+    ]
+  },
+  {
+    "slug": "search-debounce-race-condition",
+    "title": "Поиск показывает не то: дебаунс и гонка запросов",
+    "description": "Почему дебаунса мало, как отменить старый запрос и сколько миллисекунд ждать",
+    "published_on": "2024-12-19",
+    "sources": [
+      {
+        "label": "MDN: AbortController",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/API/AbortController"
+      }
+    ]
+  },
+  {
+    "slug": "redux-reselect",
+    "title": "Управление состоянием в React с помощью Redux Toolkit и Reselect: Оптимизация производительности и упрощение селекторов",
+    "description": "Настраиваем Redux Toolkit с типами и мемоизируем селекторы с помощью Reselect",
+    "published_on": "2024-11-21",
+    "sources": []
+  }
+]

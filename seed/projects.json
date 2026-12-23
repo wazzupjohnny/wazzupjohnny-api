@@ -1,0 +1,644 @@
+[
+  {
+    "slug": "k30-market",
+    "title": "K30 Маркет",
+    "description": "Подключайте популярные AI-сервисы прямо на свой аккаунт. Быстрая активация без передачи пароля и поддержка на каждом этапе",
+    "year": 2026,
+    "live_url": "https://k30market.ru/",
+    "source_url": "",
+    "technologies": [
+      "React",
+      "TypeScript",
+      "Next.js",
+      "Redux",
+      "Redux Toolkit",
+      "Framer Motion"
+    ],
+    "is_featured": true,
+    "position": 3,
+    "cover": "k30-market.webp"
+  },
+  {
+    "slug": "design-lead",
+    "title": "Портфолио дизайн-лида",
+    "description": "Сайт продуктового дизайн-лида с опытом больше 12 лет",
+    "year": 2026,
+    "live_url": "https://hivanya.github.io/2026/",
+    "source_url": "",
+    "technologies": [
+      "React",
+      "TypeScript",
+      "Next.js",
+      "Framer Motion"
+    ],
+    "is_featured": false,
+    "position": 10,
+    "cover": "design-lead.webp"
+  },
+  {
+    "slug": "propestate",
+    "title": "PropEstate",
+    "description": "Коммерческая недвижимость в продаже и аренде: бизнес-центры, помещения, участки",
+    "year": 2026,
+    "live_url": "https://propestate.ru/",
+    "source_url": "",
+    "technologies": [
+      "React",
+      "TypeScript",
+      "Next.js",
+      "Redux",
+      "Redux Toolkit",
+      "RxJS",
+      "Framer Motion",
+      "Zod"
+    ],
+    "is_featured": false,
+    "position": 10
+  },
+  {
+    "slug": "divo-divnoe",
+    "title": "Диво Дивное",
+    "description": "Сайт цветочной мастерской «Диво Дивное»",
+    "year": 2026,
+    "live_url": "https://divodivnoe.com/",
+    "source_url": "",
+    "technologies": [
+      "React",
+      "TypeScript",
+      "Next.js",
+      "Redux",
+      "Redux Toolkit",
+      "Framer Motion",
+      "Zod"
+    ],
+    "is_featured": false,
+    "position": 10
+  },
+  {
+    "slug": "react-stateful-hooks",
+    "title": "react-stateful-hooks",
+    "description": "Небольшая типобезопасная библиотека React-хуков для состояния браузера: localStorage/sessionStorage с синхронизацией между вкладками, дебаунс значений и медиазапросы. SSR-safe, покрыта тестами, собирается в ESM и CJS",
+    "year": 2026,
+    "live_url": "https://eugenepokalyuk.github.io/react-stateful-hooks/",
+    "source_url": "https://github.com/eugenepokalyuk/react-stateful-hooks",
+    "technologies": [
+      "React",
+      "TypeScript",
+      "Vite",
+      "Vitest"
+    ],
+    "is_featured": true,
+    "position": 4,
+    "cover": "react-stateful-hooks.webp"
+  },
+  {
+    "slug": "ctypto-analysis",
+    "title": "Crypto Advisor",
+    "description": "Веб-приложение для технического анализа криптовалютного рынка и управления инвестиционным портфелем",
+    "year": 2026,
+    "live_url": "https://eugenepokalyuk.github.io/ctypto-analysis/",
+    "source_url": "https://github.com/eugenepokalyuk/ctypto-analysis",
+    "technologies": [
+      "React",
+      "TypeScript",
+      "Redux",
+      "Redux Toolkit",
+      "Framer Motion",
+      "SCSS",
+      "Vite"
+    ],
+    "is_featured": false,
+    "position": 20,
+    "cover": "ctypto-analysis.webp"
+  },
+  {
+    "slug": "amplituda",
+    "title": "Амплитуда",
+    "description": "Дневник тренировок с готовыми программами. Открываешь приложение и видишь, что делать сегодня, сколько подходов и с каким весом. Раньше проект назывался «Форма»",
+    "year": 2026,
+    "live_url": "https://amplifit.ru/",
+    "source_url": "",
+    "technologies": [
+      "Next.js",
+      "TypeScript",
+      "Redux",
+      "RxJS",
+      "SCSS"
+    ],
+    "is_featured": true,
+    "position": 2,
+    "cover": "amplituda.webp"
+  },
+  {
+    "slug": "askymo",
+    "title": "Askymo",
+    "description": "Сервис кастдев-опросов: бренды изучают рынок и потенциальных покупателей без сбора персональных данных",
+    "year": 2025,
+    "live_url": "",
+    "source_url": "",
+    "technologies": [
+      "React",
+      "TypeScript",
+      "Redux",
+      "RxJS",
+      "Vite",
+      "SCSS"
+    ],
+    "is_featured": false,
+    "position": 10
+  },
+  {
+    "slug": "web3",
+    "title": "Web3-проект",
+    "description": "Закрытый проект: могу назвать только стек",
+    "year": 2025,
+    "live_url": "",
+    "source_url": "",
+    "technologies": [
+      "React",
+      "TypeScript",
+      "Redux",
+      "Redux Saga",
+      "Vite",
+      "SCSS"
+    ],
+    "is_featured": false,
+    "position": 10
+  },
+  {
+    "slug": "halsa",
+    "title": "Halsa",
+    "description": "С 2018 года Halsa создаёт персональные и проверенные решения для красоты и здоровья, одобренные врачами",
+    "year": 2025,
+    "live_url": "https://myhalsa.ru/",
+    "source_url": "",
+    "technologies": [
+      "React",
+      "TypeScript",
+      "Redux Toolkit",
+      "RxJS",
+      "Vite",
+      "SCSS",
+      "Vitest"
+    ],
+    "is_featured": true,
+    "position": 1,
+    "cover": "halsa.webp"
+  },
+  {
+    "slug": "astro-blog",
+    "title": "Blog",
+    "description": "Блог, построенный с помощью Astro — современного фреймворка для сайтов, поддерживающего серверные компоненты и Tailwind CSS для стилизации",
+    "year": 2024,
+    "live_url": "https://astro-blog-gold-kappa.vercel.app/",
+    "source_url": "https://github.com/eugenepokalyuk/astro-blog",
+    "technologies": [
+      "Astro",
+      "Preact",
+      "TypeScript",
+      "Alpine.js",
+      "Tailwind"
+    ],
+    "is_featured": false,
+    "position": 20,
+    "cover": "astro-blog.webp"
+  },
+  {
+    "slug": "next-ujjo-hot-sauce",
+    "title": "Ujjo Hot Sauce",
+    "description": "Сайт на Next.js с Tailwind CSS для продажи уникального продукта — острого соуса для кофе. Включает адаптивные компоненты: шапку, бегущую строку, карточки товаров с нестандартными рамками",
+    "year": 2024,
+    "live_url": "https://next-ujjo-hot-sauce.vercel.app/",
+    "source_url": "https://github.com/eugenepokalyuk/next-ujjo-hot-sauce",
+    "technologies": [
+      "React",
+      "TypeScript",
+      "Next.js",
+      "Tailwind"
+    ],
+    "is_featured": false,
+    "position": 20,
+    "cover": "next-ujjo-hot-sauce.webp"
+  },
+  {
+    "slug": "react-tg-web-app-dementia",
+    "title": "Фитнес для мозга",
+    "description": "Разработка сайта и тестов для сайта деменция.нет",
+    "year": 2023,
+    "live_url": "https://xn--d1acamsh7dwd.net/",
+    "source_url": "https://github.com/eugenepokalyuk/react-tg-web-app-dementia",
+    "technologies": [
+      "React",
+      "Redux",
+      "Telegram WebApp"
+    ],
+    "is_featured": false,
+    "position": 20,
+    "cover": "react-tg-web-app-dementia.webp"
+  },
+  {
+    "slug": "react-pet-store",
+    "title": "Online pet store",
+    "description": "Онлайн-магазин для животных. Список товаров, корзина, форма оплаты, анимации, виджет карты",
+    "year": 2024,
+    "live_url": "https://eugenepokalyuk.github.io/react-pet-store/",
+    "source_url": "https://github.com/eugenepokalyuk/react-pet-store",
+    "technologies": [
+      "React",
+      "TypeScript",
+      "Redux",
+      "Vite",
+      "Tailwind",
+      "Radix UI",
+      "Framer Motion"
+    ],
+    "is_featured": false,
+    "position": 20
+  },
+  {
+    "slug": "vue-skateboarding",
+    "title": "SkateHut",
+    "description": "Сайт магазина роликов и скейтбордов на Vue",
+    "year": 2024,
+    "live_url": "https://vue-skateboarding.vercel.app/",
+    "source_url": "https://github.com/eugenepokalyuk/vue-skateboarding",
+    "technologies": [
+      "Vue",
+      "Vue Router",
+      "Vite",
+      "PostCSS",
+      "Tailwind"
+    ],
+    "is_featured": false,
+    "position": 20,
+    "cover": "vue-skateboarding.webp"
+  },
+  {
+    "slug": "react-burger",
+    "title": "Stellar Burger",
+    "description": "Веб-приложение позволяет собирать и заказывать уникальные бургеры, перетаскивая ингредиенты. Есть просмотр информации об ингредиентах, отслеживание заказов в реальном времени и история заказов",
+    "year": 2023,
+    "live_url": "",
+    "source_url": "https://github.com/eugenepokalyuk/react-burger",
+    "technologies": [
+      "TypeScript",
+      "React",
+      "Redux",
+      "WebSocket",
+      "Jest",
+      "Cypress",
+      "Tailwind"
+    ],
+    "is_featured": false,
+    "position": 30
+  },
+  {
+    "slug": "react-music-collection",
+    "title": "Music collection",
+    "description": "Список музыкальной коллекции пользователя Яндекс Музыки",
+    "year": 2024,
+    "live_url": "",
+    "source_url": "https://github.com/eugenepokalyuk/react-music-collection",
+    "technologies": [
+      "React",
+      "TypeScript",
+      "Vite",
+      "Tailwind"
+    ],
+    "is_featured": false,
+    "position": 30
+  },
+  {
+    "slug": "react-freetogame",
+    "title": "Free to game",
+    "description": "FreeToGame предоставляет доступ к лучшим бесплатным многопользовательским и MMO-играм, а также вознаграждает игроков бесплатным премиум-лутом и эксклюзивными бонусами",
+    "year": 2023,
+    "live_url": "",
+    "source_url": "https://github.com/eugenepokalyuk/react-freetogame",
+    "technologies": [
+      "React",
+      "TypeScript",
+      "Redux",
+      "Vite",
+      "Jest",
+      "CSS Modules",
+      "CSS-in-JS",
+      "Node.js"
+    ],
+    "is_featured": false,
+    "position": 30
+  },
+  {
+    "slug": "next-generate-qr",
+    "title": "Beauty QR Code Generation",
+    "description": "Веб-приложение на Next.js для генерации QR-кодов с настраиваемыми фонами. Интеграция с внешними API для создания QR-кодов и динамических изображений по запросу пользователя",
+    "year": 2024,
+    "live_url": "",
+    "source_url": "https://github.com/eugenepokalyuk/next-generate-qr",
+    "technologies": [
+      "React",
+      "TypeScript",
+      "Next.js",
+      "shadcn/ui"
+    ],
+    "is_featured": false,
+    "position": 30
+  },
+  {
+    "slug": "react-skilla",
+    "title": "Call Management System",
+    "description": "Система управления звонками на React и TypeScript. Позволяет просматривать, фильтровать и взаимодействовать с записями звонков",
+    "year": 2024,
+    "live_url": "",
+    "source_url": "https://github.com/eugenepokalyuk/react-skilla",
+    "technologies": [
+      "React",
+      "TypeScript",
+      "Redux",
+      "SCSS",
+      "date-fns"
+    ],
+    "is_featured": false,
+    "position": 30
+  },
+  {
+    "slug": "react-mindbox",
+    "title": "todos",
+    "description": "Список ToDo, где пользователь может управлять своими задачами. Приложение построено с использованием React, TypeScript, Tailwind CSS и localStorage для постоянного хранения данных",
+    "year": 2024,
+    "live_url": "",
+    "source_url": "https://github.com/eugenepokalyuk/react-mindbox",
+    "technologies": [
+      "React",
+      "TypeScript",
+      "Jest",
+      "Tailwind"
+    ],
+    "is_featured": false,
+    "position": 30
+  },
+  {
+    "slug": "react-crafttech",
+    "title": "Web Paint",
+    "description": "Это приложение, предоставляет собой бесконечный холст, на котором пользователь может добавлять фигуры и манипулировать ими. Также есть возможность отмены действий в обе стороны и изменение заднего фона",
+    "year": 2024,
+    "live_url": "",
+    "source_url": "https://github.com/eugenepokalyuk/react-crafttech",
+    "technologies": [
+      "React",
+      "TypeScript",
+      "Sass",
+      "Konva"
+    ],
+    "is_featured": false,
+    "position": 30
+  },
+  {
+    "slug": "react-madsoft",
+    "title": "Школьное тестирование",
+    "description": "Система для промежуточной аттестации школьников в формате теста",
+    "year": 2024,
+    "live_url": "",
+    "source_url": "https://github.com/eugenepokalyuk/react-madsoft",
+    "technologies": [
+      "React",
+      "TypeScript",
+      "Redux",
+      "Formik",
+      "Tailwind"
+    ],
+    "is_featured": false,
+    "position": 30
+  },
+  {
+    "slug": "react-airnet",
+    "title": "AirNet To-Do list",
+    "description": "To-Do лист в виде календаря, где каждый день представлен списком задач. При нажатии на день открывается модальное окно со списком задач, в котором можно создавать новые задачи, удалять их и отмечать выполненными",
+    "year": 2024,
+    "live_url": "",
+    "source_url": "https://github.com/eugenepokalyuk/react-airnet",
+    "technologies": [
+      "React",
+      "TypeScript"
+    ],
+    "is_featured": false,
+    "position": 30
+  },
+  {
+    "slug": "react-pryaniky",
+    "title": "Pryaniky SPA",
+    "description": "Безопасное одностраничное веб-приложение для выполнения операций CRUD (создание, чтение, обновление, удаление) с данными, хранящимися на сервере",
+    "year": 2024,
+    "live_url": "",
+    "source_url": "https://github.com/eugenepokalyuk/react-pryaniky",
+    "technologies": [
+      "React",
+      "TypeScript",
+      "React Router",
+      "Redux",
+      "Redux Saga",
+      "Formik",
+      "Material UI"
+    ],
+    "is_featured": false,
+    "position": 30
+  },
+  {
+    "slug": "react-personik",
+    "title": "The game of cities",
+    "description": "Веб-приложение — игра в города на время. Цель — назвать как можно больше реальных городов. Включает проверку городов с помощью ИИ, анимацию прогресса и отображение результатов",
+    "year": 2024,
+    "live_url": "",
+    "source_url": "https://github.com/eugenepokalyuk/react-personik",
+    "technologies": [
+      "React",
+      "TypeScript",
+      "React Router",
+      "Tailwind"
+    ],
+    "is_featured": false,
+    "position": 30
+  },
+  {
+    "slug": "react-mtg",
+    "title": "Reviews SPA",
+    "description": "Одностраничное приложение на React (классовые компоненты) с Redux и TypeScript. Содержит шапку с изображением, выбор языка, живые часы и основной раздел со списком отзывов с пагинацией",
+    "year": 2024,
+    "live_url": "",
+    "source_url": "https://github.com/eugenepokalyuk/react-mtg",
+    "technologies": [
+      "React",
+      "TypeScript",
+      "Redux",
+      "Vite"
+    ],
+    "is_featured": false,
+    "position": 30
+  },
+  {
+    "slug": "react-iway",
+    "title": "Trips Management System",
+    "description": "Веб-приложение на React для управления поездками. Включает список поездок, подробные карточки, поиск, фильтрацию и пагинацию",
+    "year": 2024,
+    "live_url": "",
+    "source_url": "https://github.com/eugenepokalyuk/react-iway",
+    "technologies": [
+      "React",
+      "TypeScript",
+      "React Router",
+      "Redux",
+      "Vite",
+      "Ant Design",
+      "SCSS"
+    ],
+    "is_featured": false,
+    "position": 30
+  },
+  {
+    "slug": "next-aceplace",
+    "title": "Organization Info Finder",
+    "description": "Приложение на Next.js для поиска организаций по ИНН с отображением подробной информации. Данные берутся из DaData API",
+    "year": 2024,
+    "live_url": "",
+    "source_url": "https://github.com/eugenepokalyuk/next-aceplace",
+    "technologies": [
+      "React",
+      "TypeScript",
+      "Next.js",
+      "SSR",
+      "DaData API",
+      "SCSS"
+    ],
+    "is_featured": false,
+    "position": 30
+  },
+  {
+    "slug": "static-helper-designcareer",
+    "title": "Helper: интенсив по карьере",
+    "description": "Лендинг интенсива, основанного на исследовании карьер ведущих дизайнеров",
+    "year": 2024,
+    "live_url": "",
+    "source_url": "https://github.com/eugenepokalyuk/static-helper-designcareer",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "is_featured": false,
+    "position": 30
+  },
+  {
+    "slug": "static-helper-garantiya",
+    "title": "Helper: гарантия трудоустройства",
+    "description": "Лендинг о гарантии трудоустройства для дизайнеров",
+    "year": 2024,
+    "live_url": "",
+    "source_url": "https://github.com/eugenepokalyuk/static-helper-garantiya",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "is_featured": false,
+    "position": 30
+  },
+  {
+    "slug": "static-helper-main-page",
+    "title": "Helper: главная страница",
+    "description": "Лендинг платформы для развития карьеры дизайнеров",
+    "year": 2024,
+    "live_url": "",
+    "source_url": "https://github.com/eugenepokalyuk/static-helper-main-page",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "is_featured": false,
+    "position": 30
+  },
+  {
+    "slug": "react-helper-personal-account",
+    "title": "Helper: личный кабинет дизайнера",
+    "description": "Личный кабинет дизайнера на платформе Helper",
+    "year": 2024,
+    "live_url": "",
+    "source_url": "https://github.com/eugenepokalyuk/react-helper-personal-account",
+    "technologies": [
+      "React",
+      "TypeScript",
+      "Redux",
+      "Vite",
+      "Tailwind"
+    ],
+    "is_featured": false,
+    "position": 30
+  },
+  {
+    "slug": "helper-become-designer",
+    "title": "Helper: стать дизайнером",
+    "description": "Приложение платформы Helper для тех, кто хочет стать дизайнером",
+    "year": 2024,
+    "live_url": "",
+    "source_url": "https://github.com/eugenepokalyuk/helper-become-designer",
+    "technologies": [
+      "React",
+      "TypeScript",
+      "Redux",
+      "Vite",
+      "Tailwind"
+    ],
+    "is_featured": false,
+    "position": 30
+  },
+  {
+    "slug": "next-inwood",
+    "title": "Inwood",
+    "description": "Стильный сайт с адаптивным дизайном и современной UI/UX для эксклюзивной коллекции мебели. Включает карусель товаров, подробные карточки, спецпредложения и футер с соцсетями",
+    "year": 2024,
+    "live_url": "",
+    "source_url": "https://github.com/eugenepokalyuk/next-inwood",
+    "technologies": [
+      "React",
+      "TypeScript",
+      "Next.js",
+      "Tailwind"
+    ],
+    "is_featured": false,
+    "position": 30
+  },
+  {
+    "slug": "react-real-estate",
+    "title": "Real Estate",
+    "description": "Лендинг компании, специализирующейся на экстерьере недвижимости. Современный и интуитивный интерфейс на React, акцент на портфолио реализованных проектов с качественными фото и описаниями",
+    "year": 2024,
+    "live_url": "",
+    "source_url": "https://github.com/eugenepokalyuk/react-real-estate",
+    "technologies": [
+      "React",
+      "TypeScript",
+      "CSS Modules"
+    ],
+    "is_featured": false,
+    "position": 30
+  },
+  {
+    "slug": "quizbox",
+    "title": "Quizbox",
+    "description": "Квизы для живой игры: ведущий выводит вопросы на большой экран, гости отвечают с телефонов в реальном времени. Перезапуск сервера не обрывает игру, а новые квизы создаются в админке без правки кода",
+    "year": 2026,
+    "live_url": "https://quiz.wazzupjohnny.ru/",
+    "source_url": "",
+    "technologies": [
+      "React",
+      "TypeScript",
+      "Vite",
+      "Node.js",
+      "Socket.IO",
+      "Django"
+    ],
+    "is_featured": false,
+    "position": 5,
+    "cover": "quizbox.webp"
+  }
+]

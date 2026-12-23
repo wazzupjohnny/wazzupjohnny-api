@@ -1,0 +1,39 @@
+import json
+
+import pytest
+from django.core.management import call_command
+
+from apps.articles.models import Article
+from apps.common.management.commands.import_content import SEED_DIR
+from apps.principles.models import Principle
+from apps.projects.models import Project
+
+pytestmark = pytest.mark.django_db
+
+
+@pytest.fixture(autouse=True)
+def media_root(settings, tmp_path):
+    settings.MEDIA_ROOT = tmp_path
+
+
+@pytest.mark.parametrize(
+    ("model", "file"),
+    [(Project, "projects.json"), (Article, "articles.json"), (Principle, "principles.json")],
+)
+def test_import_adds_every_seed_record_and_data_is_valid(model, file):
+    call_command("import_content")
+
+    assert model.objects.count() == len(json.loads((SEED_DIR / file).read_text(encoding="utf-8")))
+    for record in model.objects.all():
+        record.full_clean()
+
+
+def test_repeated_import_preserves_admin_edits():
+    call_command("import_content")
+    total = Project.objects.count()
+    Project.objects.filter(slug="halsa").update(title="Изменено")
+
+    call_command("import_content")
+
+    assert Project.objects.count() == total
+    assert Project.objects.get(slug="halsa").title == "Изменено"

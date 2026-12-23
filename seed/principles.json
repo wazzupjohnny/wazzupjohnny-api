@@ -1,0 +1,30 @@
+[
+  {
+    "title": "Типы описывают интерфейс, а не ответ сервера",
+    "text": "В сторе лежит только то, что нужно экрану. Бэкенд меняет схему, а компоненты этого не замечают",
+    "link_label": "Статья про интерфейсы в Redux",
+    "article": "redux-store-interface",
+    "position": 1
+  },
+  {
+    "title": "Данные вместо ветвлений",
+    "text": "Разросшийся switch-case превращаю в объект с составными ключами: новый случай это одна строка, а пропущенный найдет TypeScript",
+    "link_label": "Статья про составные ключи",
+    "article": "compound-keys-react-modern-switch-case",
+    "position": 2
+  },
+  {
+    "title": "Асинхронность живёт отдельно от компонентов",
+    "text": "Компонент сообщает о событии, а отменой, повтором и порядком запросов управляет один слой",
+    "link_label": "Статья про Redux Observable и RxJS",
+    "article": "redux-observable-vs-redux-saga",
+    "position": 3
+  },
+  {
+    "title": "Повторяется? Значит, библиотека",
+    "text": "Хуки для состояния браузера собрал в npm-пакет с тестами и документацией. На нём работает поиск по проектам на этом сайте",
+    "link_label": "react-stateful-hooks на GitHub",
+    "external_url": "https://github.com/eugenepokalyuk/react-stateful-hooks",
+    "position": 4
+  }
+]
