@@ -14,8 +14,8 @@
       "Redux Toolkit",
       "Framer Motion"
     ],
-    "is_featured": true,
-    "position": 3,
+    "is_featured": false,
+    "position": 10,
     "cover": "k30-market.webp"
   },
   {
@@ -71,8 +71,9 @@
       "Framer Motion",
       "Zod"
     ],
-    "is_featured": false,
-    "position": 10
+    "is_featured": true,
+    "position": 3,
+    "cover": "divo-divnoe.webp"
   },
   {
     "slug": "react-stateful-hooks",
