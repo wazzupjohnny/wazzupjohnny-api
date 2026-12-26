@@ -16,6 +16,7 @@ urlpatterns = [
     path("api/v1/articles/", include("apps.articles.urls")),
     path("api/v1/principles/", include("apps.principles.urls")),
     path("api/v1/hobbies/", include("apps.hobbies.urls")),
+    path("api/v1/resume/", include("apps.resume.urls")),
     # Только для локалки, на сервере картинки отдаёт nginx
     *static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT),
 ]

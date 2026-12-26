@@ -34,6 +34,7 @@ INSTALLED_APPS = [
     "apps.articles",
     "apps.principles",
     "apps.hobbies",
+    "apps.resume",
 ]
 
 MIDDLEWARE = [

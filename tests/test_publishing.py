@@ -48,6 +48,7 @@ def test_rebuild_is_skipped_without_token(
         "articles_article",
         "principles_principle",
         "hobbies_hobby",
+        "resume_resume",
     ],
 )
 def test_admin_pages_open(admin_client, model):
